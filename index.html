@@ -3,9 +3,17 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Documentation, downloads, and live status for the Home Assistant Material Design 3 companion site." />
-    <meta name="theme-color" content="#6750a4" />
-    <title>Lang GUI Hub · Docs, Downloads &amp; Status</title>
+    <meta name="description" content="Lang GUI Hub is the documentation, verified-download, and status surface for the Home Assistant companion. It is never the application runtime." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Lang GUI Hub — Home Assistant, beautifully orchestrated." />
+    <meta property="og:description" content="Guided setup, verified downloads, and honest status for the local Home Assistant companion." />
+    <meta property="og:image" content="assets/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Lang GUI Hub card with the tagline Home Assistant, beautifully orchestrated." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#4f46e5" />
+    <title>Lang GUI Hub — Home Assistant, beautifully orchestrated</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
   </head>
@@ -18,7 +26,7 @@
           <span class="brand-mark" aria-hidden="true"></span>
           <div>
             <p class="brand-title">Lang GUI Hub</p>
-            <p class="brand-subtitle">Home Assistant companion</p>
+            <p class="brand-subtitle">Home Assistant companion · Material Design 3</p>
           </div>
         </div>
         <nav aria-label="Primary" class="tabs-nav">
@@ -38,44 +46,88 @@
     <main id="main" class="container">
       <section id="panel-overview" class="panel active" role="tabpanel" aria-labelledby="tab-overview" tabindex="0">
         <article class="hero card elevated">
-          <p class="eyebrow">Documentation · download · status</p>
-          <h1>Everything you need to know about the Lang GUI Hub.</h1>
+          <p class="eyebrow">Local-first smart home control</p>
+          <h1>Home Assistant, beautifully orchestrated.</h1>
           <p class="lede">
-            Browse setup guides, review release downloads, and check current service health.
-            This website is documentation-only and never runs or replaces the installed application.
+            Lang GUI turns your local Home Assistant instance into a calm, expressive desktop experience.
+            Guided setup, native controls, and honest diagnostics keep your home visible without turning it
+            into another dashboard you have to manage.
           </p>
           <div class="hero-actions">
-            <button class="filled-button" data-goto="docs">Read the docs</button>
-            <button class="outlined-button" data-goto="download">Get the installer</button>
+            <button class="filled-button" data-goto="docs">Explore the experience</button>
+            <button class="tonal-button" data-goto="download">Check downloads</button>
+          </div>
+
+          <div class="metrics-grid">
+            <div class="metric-card">
+              <span class="metric-icon" aria-hidden="true">🏠</span>
+              <div>
+                <span class="metric-value">Local</span>
+                <p class="metric-label">Your instance, your network</p>
+              </div>
+            </div>
+            <div class="metric-card">
+              <span class="metric-icon" aria-hidden="true">🎨</span>
+              <div>
+                <span class="metric-value">M3 Expressive</span>
+                <p class="metric-label">Layered, accessible design</p>
+              </div>
+            </div>
+            <div class="metric-card">
+              <span class="metric-icon" aria-hidden="true">🛡️</span>
+              <div>
+                <span class="metric-value">Honest</span>
+                <p class="metric-label">No invented release claims</p>
+              </div>
+            </div>
           </div>
         </article>
 
         <div class="boundary-banner" role="note">
-          <strong>Important boundary:</strong> this website provides documentation, downloads, and status only.
-          It is not the application, not a runtime environment, and cannot control devices.
+          <span class="banner-mark" aria-hidden="true">🧭</span>
+          <p><strong>Clear boundary:</strong> this website provides documentation, downloads, and status only.
+          It is not the application, not a runtime environment, and cannot control devices.</p>
         </div>
 
+        <h2 class="section-heading">A companion that respects the home it serves</h2>
         <div class="feature-grid">
-          <article class="card">
-            <h2>Guided documentation</h2>
-            <p>Step-by-step articles cover installation, configuration, troubleshooting, and updates.</p>
+          <article class="card feature-card">
+            <span class="feature-icon" aria-hidden="true">✨</span>
+            <h2>Designed, not bolted on</h2>
+            <p>Material Design 3 color roles, depth, and motion are part of the product’s structure —
+               with reduced-motion support built in from the first screen.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="feature-icon" aria-hidden="true">⚡</span>
+            <h2>Fast, local, focused</h2>
+            <p>The desktop companion speaks directly to your local Home Assistant instance. No account hop,
+               no hosted middleman, no cloud dependency for everyday control.</p>
           </article>
           <article class="card">
-            <h2>Verified downloads</h2>
-            <p>Download pages link to published releases and clearly identify platform requirements.</p>
+            <span class="feature-icon" aria-hidden="true">🔍</span>
+            <h2>Transparent by default</h2>
+            <p>Status is evidence-backed, releases are listed only when verified, and every limitation is
+               stated plainly instead of hidden behind a placeholder.</p>
           </article>
-          <article class="card">
-            <h2>Honest status reporting</h2>
-            <p>Status cards show what has actually been verified, with evidence links when available.</p>
+          <article class="card feature-card">
+            <span class="feature-icon" aria-hidden="true">♿</span>
+            <h2>Accessible at the core</h2>
+            <p>Keyboard-first navigation, visible focus, semantic structure, and screen-reader labels are
+               product requirements — not a checklist added after the visuals.</p>
           </article>
         </div>
       </section>
 
       <section id="panel-docs" class="panel" role="tabpanel" aria-labelledby="tab-docs" tabindex="0" hidden>
-        <h1>Documentation</h1>
-        <p class="lede">Start with installation, then continue through configuration and recovery.</p>
+        <div class="page-head">
+          <p class="eyebrow">Documentation</p>
+          <h1>From download to daily rhythm</h1>
+          <p class="lede">Start with installation, then continue through configuration and recovery.
+             Every step stays inside the desktop application or your own Home Assistant instance.</p>
+        </div>
         <div class="doc-grid">
-          <article class="card">
+          <article class="card doc-card">
+            <span class="doc-icon" aria-hidden="true">📦</span>
             <h2>Install</h2>
             <ol>
               <li>Download the supported installer from the Downloads tab.</li>
@@ -83,12 +135,15 @@
               <li>Launch the installed application and complete first-run setup there.</li>
             </ol>
           </article>
-          <article class="card">
+          <article class="card doc-card">
+            <span class="doc-icon" aria-hidden="true">🔗</span>
             <h2>Connect Home Assistant</h2>
             <p>The desktop application accepts your local instance URL and access token directly.
                This website does not collect credentials or connect on your behalf.</p>
+            <p class="doc-note">Keep the token read-only unless a feature specifically documents why it needs more.</p>
           </article>
-          <article class="card">
+          <article class="card doc-card">
+            <span class="doc-icon" aria-hidden="true">🧰</span>
             <h2>Troubleshoot</h2>
             <ul>
               <li>Confirm the local Home Assistant instance is reachable.</li>
@@ -100,9 +155,13 @@
       </section>
 
       <section id="panel-download" class="panel" role="tabpanel" aria-labelledby="tab-download" tabindex="0" hidden>
-        <h1>Downloads</h1>
-        <p class="lede">Published installers appear here once verified. No placeholder links are shown.</p>
+        <div class="page-head">
+          <p class="eyebrow">Downloads</p>
+          <h1>Verified releases only</h1>
+          <p class="lede">Published installers appear here once verified. No placeholder links are shown.</p>
+        </div>
         <article class="card empty-state">
+          <span class="empty-icon" aria-hidden="true">📭</span>
           <h2>No verified installer yet</h2>
           <p>This scaffold intentionally leaves the download list empty until a real release asset exists.
              When one is published, its version, platform, size, checksum, and immutable release URL will be listed here.</p>
@@ -110,13 +169,16 @@
       </section>
 
       <section id="panel-status" class="panel" role="tabpanel" aria-labelledby="tab-status" tabindex="0" hidden>
-        <h1>Status</h1>
-        <p class="lede">Current state of the site and related delivery surfaces.</p>
+        <div class="page-head">
+          <p class="eyebrow">Status</p>
+          <h1>Current state, stated honestly</h1>
+          <p class="lede">Each card reflects what has actually been verified — not what is planned or hoped for.</p>
+        </div>
         <div class="status-grid">
           <article class="status-card success">
             <span class="status-dot" aria-hidden="true"></span>
             <div>
-              <h2>Website scaffold</h2>
+              <h2>Website experience</h2>
               <p><span class="state-label">Verified</span> Local structure, accessibility basics, and navigation are in place.</p>
             </div>
           </article>
@@ -130,7 +192,7 @@
           <article class="status-card pending">
             <span class="status-dot" aria-hidden="true"></span>
             <div>
-              <h2>Live hosting</h2>
+              <h2>Live publication</h2>
               <p><span class="state-label">Not started</span> Publishing was explicitly deferred by request.</p>
             </div>
           </article>
@@ -140,7 +202,10 @@
 
     <footer class="site-footer surface-2">
       <div class="container footer-row">
-        <p>&copy; 2026 Lang GUI Hub. Documentation-only website.</p>
+        <div>
+          <p class="footer-strong">Lang GUI Hub</p>
+          <p>&copy; 2026. Documentation-only website.</p>
+        </div>
         <p>This site does not host the application runtime or replace any installed product.</p>
       </div>
     </footer>
