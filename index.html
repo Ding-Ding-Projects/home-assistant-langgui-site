@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Documentation, downloads, and live status for the Home Assistant Material Design 3 companion site." />
+    <meta name="theme-color" content="#6750a4" />
+    <title>Lang GUI Hub · Docs, Downloads &amp; Status</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header surface-1">
+      <div class="container header-row">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <div>
+            <p class="brand-title">Lang GUI Hub</p>
+            <p class="brand-subtitle">Home Assistant companion</p>
+          </div>
+        </div>
+        <nav aria-label="Primary" class="tabs-nav">
+          <button id="tab-overview" class="tab active" role="tab" aria-selected="true"
+                  aria-controls="panel-overview">Overview</button>
+          <button id="tab-docs" class="tab" role="tab" aria-selected="false"
+                  aria-controls="panel-docs">Docs</button>
+          <button id="tab-download" class="tab" role="tab" aria-selected="false"
+                  aria-controls="panel-download">Downloads</button>
+          <button id="tab-status" class="tab" role="tab" aria-selected="false"
+                  aria-controls="panel-status">Status</button>
+          <span class="active-tab-indicator" aria-hidden="true"></span>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="container">
+      <section id="panel-overview" class="panel active" role="tabpanel" aria-labelledby="tab-overview" tabindex="0">
+        <article class="hero card elevated">
+          <p class="eyebrow">Documentation · download · status</p>
+          <h1>Everything you need to know about the Lang GUI Hub.</h1>
+          <p class="lede">
+            Browse setup guides, review release downloads, and check current service health.
+            This website is documentation-only and never runs or replaces the installed application.
+          </p>
+          <div class="hero-actions">
+            <button class="filled-button" data-goto="docs">Read the docs</button>
+            <button class="outlined-button" data-goto="download">Get the installer</button>
+          </div>
+        </article>
+
+        <div class="boundary-banner" role="note">
+          <strong>Important boundary:</strong> this website provides documentation, downloads, and status only.
+          It is not the application, not a runtime environment, and cannot control devices.
+        </div>
+
+        <div class="feature-grid">
+          <article class="card">
+            <h2>Guided documentation</h2>
+            <p>Step-by-step articles cover installation, configuration, troubleshooting, and updates.</p>
+          </article>
+          <article class="card">
+            <h2>Verified downloads</h2>
+            <p>Download pages link to published releases and clearly identify platform requirements.</p>
+          </article>
+          <article class="card">
+            <h2>Honest status reporting</h2>
+            <p>Status cards show what has actually been verified, with evidence links when available.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="panel-docs" class="panel" role="tabpanel" aria-labelledby="tab-docs" tabindex="0" hidden>
+        <h1>Documentation</h1>
+        <p class="lede">Start with installation, then continue through configuration and recovery.</p>
+        <div class="doc-grid">
+          <article class="card">
+            <h2>Install</h2>
+            <ol>
+              <li>Download the supported installer from the Downloads tab.</li>
+              <li>Allow the operating system's unsigned-installer warning if it appears.</li>
+              <li>Launch the installed application and complete first-run setup there.</li>
+            </ol>
+          </article>
+          <article class="card">
+            <h2>Connect Home Assistant</h2>
+            <p>The desktop application accepts your local instance URL and access token directly.
+               This website does not collect credentials or connect on your behalf.</p>
+          </article>
+          <article class="card">
+            <h2>Troubleshoot</h2>
+            <ul>
+              <li>Confirm the local Home Assistant instance is reachable.</li>
+              <li>Check that the token has read access to required entities.</li>
+              <li>Review the application's built-in diagnostics before contacting support.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="panel-download" class="panel" role="tabpanel" aria-labelledby="tab-download" tabindex="0" hidden>
+        <h1>Downloads</h1>
+        <p class="lede">Published installers appear here once verified. No placeholder links are shown.</p>
+        <article class="card empty-state">
+          <h2>No verified installer yet</h2>
+          <p>This scaffold intentionally leaves the download list empty until a real release asset exists.
+             When one is published, its version, platform, size, checksum, and immutable release URL will be listed here.</p>
+        </article>
+      </section>
+
+      <section id="panel-status" class="panel" role="tabpanel" aria-labelledby="tab-status" tabindex="0" hidden>
+        <h1>Status</h1>
+        <p class="lede">Current state of the site and related delivery surfaces.</p>
+        <div class="status-grid">
+          <article class="status-card success">
+            <span class="status-dot" aria-hidden="true"></span>
+            <div>
+              <h2>Website scaffold</h2>
+              <p><span class="state-label">Verified</span> Local structure, accessibility basics, and navigation are in place.</p>
+            </div>
+          </article>
+          <article class="status-card pending">
+            <span class="status-dot" aria-hidden="true"></span>
+            <div>
+              <h2>Published release</h2>
+              <p><span class="state-label">Pending</span> No verified installer has been attached yet.</p>
+            </div>
+          </article>
+          <article class="status-card pending">
+            <span class="status-dot" aria-hidden="true"></span>
+            <div>
+              <h2>Live hosting</h2>
+              <p><span class="state-label">Not started</span> Publishing was explicitly deferred by request.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer surface-2">
+      <div class="container footer-row">
+        <p>&copy; 2026 Lang GUI Hub. Documentation-only website.</p>
+        <p>This site does not host the application runtime or replace any installed product.</p>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Lang GUI Hub mark">
+  <rect width="64" height="64" rx="18" fill="#6750a4"/>
+  <path d="M19 43V21h6v16h11v6H19Z" fill="#fff"/>
+  <circle cx="45" cy="24" r="6" fill="#eaddff"/>
+</svg>
