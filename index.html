@@ -12,7 +12,7 @@
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Lang GUI Hub card with the tagline Home Assistant, beautifully orchestrated." />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#4f46e5" />
+    <meta name="theme-color" content="#4338ca" />
     <title>Lang GUI Hub — Home Assistant, beautifully orchestrated</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
@@ -45,43 +45,83 @@
 
     <main id="main" class="container">
       <section id="panel-overview" class="panel active" role="tabpanel" aria-labelledby="tab-overview" tabindex="0">
-        <article class="hero card elevated">
-          <p class="eyebrow">Local-first smart home control</p>
-          <h1>Home Assistant, beautifully orchestrated.</h1>
-          <p class="lede">
-            Lang GUI turns your local Home Assistant instance into a calm, expressive desktop experience.
-            Guided setup, native controls, and honest diagnostics keep your home visible without turning it
-            into another dashboard you have to manage.
-          </p>
-          <div class="hero-actions">
-            <button class="filled-button" data-goto="docs">Explore the experience</button>
-            <button class="tonal-button" data-goto="download">Check downloads</button>
-          </div>
+        <div class="hero-layout">
+          <article class="hero card elevated">
+            <p class="eyebrow">Local-first smart home control</p>
+            <h1>Home Assistant,<br />beautifully orchestrated.</h1>
+            <p class="lede">
+              Lang GUI turns your local Home Assistant instance into a calm, expressive desktop experience.
+              Guided setup, native controls, and honest diagnostics keep your home visible without turning it
+              into another dashboard you have to manage.
+            </p>
+            <div class="hero-actions">
+              <button class="filled-button" data-goto="docs">Explore the experience</button>
+              <button class="tonal-button" data-goto="download">Check downloads</button>
+            </div>
 
-          <div class="metrics-grid">
-            <div class="metric-card">
-              <span class="metric-icon" aria-hidden="true">🏠</span>
-              <div>
-                <span class="metric-value">Local</span>
-                <p class="metric-label">Your instance, your network</p>
+            <div class="metrics-grid">
+              <div class="metric-card">
+                <span class="metric-icon" aria-hidden="true">🏠</span>
+                <div>
+                  <span class="metric-value">Local</span>
+                  <p class="metric-label">Your instance, your network</p>
+                </div>
+              </div>
+              <div class="metric-card">
+                <span class="metric-icon" aria-hidden="true">🎨</span>
+                <div>
+                  <span class="metric-value">M3 Expressive</span>
+                  <p class="metric-label">Layered, accessible design</p>
+                </div>
+              </div>
+              <div class="metric-card">
+                <span class="metric-icon" aria-hidden="true">🛡️</span>
+                <div>
+                  <span class="metric-value">Honest</span>
+                  <p class="metric-label">No invented release claims</p>
+                </div>
               </div>
             </div>
-            <div class="metric-card">
-              <span class="metric-icon" aria-hidden="true">🎨</span>
-              <div>
-                <span class="metric-value">M3 Expressive</span>
-                <p class="metric-label">Layered, accessible design</p>
+          </article>
+
+          <div class="hero-visual" aria-hidden="true">
+            <div class="preview-window">
+              <div class="preview-chrome">
+                <span class="preview-dot red"></span>
+                <span class="preview-dot yellow"></span>
+                <span class="preview-dot green"></span>
               </div>
-            </div>
-            <div class="metric-card">
-              <span class="metric-icon" aria-hidden="true">🛡️</span>
-              <div>
-                <span class="metric-value">Honest</span>
-                <p class="metric-label">No invented release claims</p>
+              <div class="preview-body">
+                <div class="preview-header">
+                  <span class="preview-title">Living Room</span>
+                  <span class="preview-temp">21.5°</span>
+                </div>
+                <div class="preview-tiles">
+                  <div class="preview-tile on">
+                    <span class="tile-icon">💡</span>
+                    <span class="tile-label">Ceiling</span>
+                  </div>
+                  <div class="preview-tile">
+                    <span class="tile-icon">🔒</span>
+                    <span class="tile-label">Front door</span>
+                  </div>
+                  <div class="preview-tile on">
+                    <span class="tile-icon">🎵</span>
+                    <span class="tile-label">Speaker</span>
+                  </div>
+                  <div class="preview-tile">
+                    <span class="tile-icon">🌡️</span>
+                    <span class="tile-label">Thermostat</span>
+                  </div>
+                </div>
+                <div class="preview-bar">
+                  <div class="preview-bar-fill" style="width: 68%"></div>
+                </div>
+                <p class="preview-caption">Illustrative concept — not a screenshot of the shipped application.</p>
               </div>
             </div>
           </div>
-        </article>
+        </div>
 
         <div class="boundary-banner" role="note">
           <span class="banner-mark" aria-hidden="true">🧭</span>
@@ -114,6 +154,28 @@
             <h2>Accessible at the core</h2>
             <p>Keyboard-first navigation, visible focus, semantic structure, and screen-reader labels are
                product requirements — not a checklist added after the visuals.</p>
+          </article>
+        </div>
+
+        <h2 class="section-heading">Three steps to a calmer home</h2>
+        <div class="steps-grid">
+          <article class="card step-card">
+            <span class="step-number">01</span>
+            <span class="step-icon" aria-hidden="true">⬇️</span>
+            <h3>Download the installer</h3>
+            <p>Get the verified, unsigned installer from the Downloads tab. No placeholder links, no guesswork.</p>
+          </article>
+          <article class="card step-card">
+            <span class="step-number">02</span>
+            <span class="step-icon" aria-hidden="true">🔌</span>
+            <h3>Connect Home Assistant</h3>
+            <p>Point the desktop app at your local instance URL and access token. Setup happens in the app, not here.</p>
+          </article>
+          <article class="card step-card">
+            <span class="step-number">03</span>
+            <span class="step-icon" aria-hidden="true">🏠</span>
+            <h3>Control locally</h3>
+            <p>Rooms, devices, and automations render in a calm, expressive interface — all on your own network.</p>
           </article>
         </div>
       </section>
@@ -202,10 +264,21 @@
 
     <footer class="site-footer surface-2">
       <div class="container footer-row">
-        <div>
-          <p class="footer-strong">Lang GUI Hub</p>
-          <p>&copy; 2026. Documentation-only website.</p>
+        <div class="footer-brand">
+          <span class="brand-mark footer-mark" aria-hidden="true"></span>
+          <div>
+            <p class="footer-strong">Lang GUI Hub</p>
+            <p>&copy; 2026. Documentation-only website.</p>
+          </div>
         </div>
+        <nav aria-label="Footer" class="footer-nav">
+          <button class="footer-link" data-goto="overview">Overview</button>
+          <button class="footer-link" data-goto="docs">Docs</button>
+          <button class="footer-link" data-goto="download">Downloads</button>
+          <button class="footer-link" data-goto="status">Status</button>
+        </nav>
+      </div>
+      <div class="container footer-boundary">
         <p>This site does not host the application runtime or replace any installed product.</p>
       </div>
     </footer>
